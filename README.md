@@ -1,6 +1,6 @@
 
 # Olá, sou Lays Souza!
-## Desenvolvedora Front-end.
+## Desenvolvedora FullStack.
 
 ### Tecnologias que uso:
 
